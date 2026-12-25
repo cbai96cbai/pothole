@@ -1,0 +1,7423 @@
+{
+ "cleared": 3,
+ "counts": [
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 6
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Encampment",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 24
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 24
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 3
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 9
+  },
+  {
+   "board": 1,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 7
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 7
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 6
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 7
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 55
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 6
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 4
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 6
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 32
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 28
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 6
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 3
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 4,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 3
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 3
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 7
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 34
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 42
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 7
+  },
+  {
+   "board": 5,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 6
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 15
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 10
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 5
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Encampment",
+   "n": 3
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 4
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 33
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 23
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 9
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 10
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 34
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 16
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 6
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 3
+  },
+  {
+   "board": 8,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 14
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 39
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 19
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 8
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 9
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 10
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 37
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 7
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 3
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 5
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 15
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Damaged Tree",
+   "n": 3
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 25
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 14
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 3
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Bronx",
+   "complaint_type": "Water Maintenance",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 10
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Blocked Driveway",
+   "n": 14
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Dumping",
+   "n": 5
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Illegal Parking",
+   "n": 25
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Commercial",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Residential",
+   "n": 22
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Street Condition",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Street Light Condition",
+   "n": 5
+  },
+  {
+   "board": 12,
+   "borough": "Bronx",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 6
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 5
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 7
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 6
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 3
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 4
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 28
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 3
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 10
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 6
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 4
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 1,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 8
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 7
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 6
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 119
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 4
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 23
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 6
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 8
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 9
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 5
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 293
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 16
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 4
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 3
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 3
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 16
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 3
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 6
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 4
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 3
+  },
+  {
+   "board": 4,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 3
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 91
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 18
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 7
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 5
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 96
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 4
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 19
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 4
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 5
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 4
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 178
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 16
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 7
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 7
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 19
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 4
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 6
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 4
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 3
+  },
+  {
+   "board": 7,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 6
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 4
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 82
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 5
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 8,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 6
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 14
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 14
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 18
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 5
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 93
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 5
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 5
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 3
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 3
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 10,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 3
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 32
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 5
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 103
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 62
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 11,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 5
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 9
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 5
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 13
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 38
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 9
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 1
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 9
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 5
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 19
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 9
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 13,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 4
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 13
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 9
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Encampment",
+   "n": 2
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 3
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 4
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 24
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 38
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 7
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 8
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 13
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 5
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 4
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 7
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 61
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 4
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 12
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 4
+  },
+  {
+   "board": 15,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 3
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 8
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 4
+  },
+  {
+   "board": 16,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 6
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 1
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 13
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 18
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 7
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 17,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 15
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Blocked Driveway",
+   "n": 15
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Damaged Tree",
+   "n": 2
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Dirty Condition",
+   "n": 6
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "n": 30
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Residential",
+   "n": 7
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Street Light Condition",
+   "n": 5
+  },
+  {
+   "board": 18,
+   "borough": "Brooklyn",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 5
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 17
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 4
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 16
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 6
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 13
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 5
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 10
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 15
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 5
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 9
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 41
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 28
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 17
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 6
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 5
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Blocked Driveway",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 28
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 6
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 16
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 7
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 12
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 7
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 5
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Manhattan",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 1
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 14
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 25
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 38
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 6
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 4
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 13
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 5,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 5
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 31
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 7
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 14
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 8
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Vehicle",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 3
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 5
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 8
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 6
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 17
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 24
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Vehicle",
+   "n": 4
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 3
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 19
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 17
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 9
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 3
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 9
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 8,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 16
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 7
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 10
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 3
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 15
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 8
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 4
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 14
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 29
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 6
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 3
+  },
+  {
+   "board": 11,
+   "borough": "Manhattan",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Blocked Driveway",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Encampment",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Illegal Parking",
+   "n": 19
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Commercial",
+   "n": 8
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Residential",
+   "n": 23
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 16
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Manhattan",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 7
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 16
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 16
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 69
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 11
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 25
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 5
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 10
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Encampment",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 36
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 9
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 8
+  },
+  {
+   "board": 2,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 5
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 22
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Encampment",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 40
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 5
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 8
+  },
+  {
+   "board": 3,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 3
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 3
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 14
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 17
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 5
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 4,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 17
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 15
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 3
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 3
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 84
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 18
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 6
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 6
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 2
+  },
+  {
+   "board": 5,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 10
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 30
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 12
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 3
+  },
+  {
+   "board": 6,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 19
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 16
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 5
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 8
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 39
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 6
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 11
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 8
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 6
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 3
+  },
+  {
+   "board": 7,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 4
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 5
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 20
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 60
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 16
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 4
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 4
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 8
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 26
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 2
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 53
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 5
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 5
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 4
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 5
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 9,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 17
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 17
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 56
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 3
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 2
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 8
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 10,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 8
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 5
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Encampment",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 29
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 2
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 4
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 7
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 4
+  },
+  {
+   "board": 11,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 4
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 25
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 17
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 7
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 37
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Noise - Commercial",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 13
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 5
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Noise - Vehicle",
+   "n": 3
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 5
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 2
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  },
+  {
+   "board": 12,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 7
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 10
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 6
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Damaged Tree",
+   "n": 3
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Dirty Condition",
+   "n": 5
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 30
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 5
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 6
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 6
+  },
+  {
+   "board": 13,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 6
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 2
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Illegal Parking",
+   "n": 20
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "n": 4
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Noise - Residential",
+   "n": 10
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Street Condition",
+   "n": 4
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Street Light Condition",
+   "n": 1
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 6
+  },
+  {
+   "board": 14,
+   "borough": "Queens",
+   "complaint_type": "Water Maintenance",
+   "n": 3
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 15
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Blocked Driveway",
+   "n": 4
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Dirty Condition",
+   "n": 3
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 2
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Homeless Person Assistance",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Illegal Parking",
+   "n": 13
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Noise",
+   "n": 3
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Noise - Residential",
+   "n": 11
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Street Light Condition",
+   "n": 7
+  },
+  {
+   "board": 1,
+   "borough": "Staten Island",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 4
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Blocked Driveway",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Dirty Condition",
+   "n": 7
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 3
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Illegal Dumping",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Illegal Parking",
+   "n": 11
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Noise",
+   "n": 1
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Noise - Commercial",
+   "n": 4
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Noise - Residential",
+   "n": 19
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Noise - Vehicle",
+   "n": 2
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Street Condition",
+   "n": 4
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Street Light Condition",
+   "n": 6
+  },
+  {
+   "board": 2,
+   "borough": "Staten Island",
+   "complaint_type": "Water Maintenance",
+   "n": 7
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Abandoned Vehicle",
+   "n": 6
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Blocked Driveway",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Damaged Tree",
+   "n": 5
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Dirty Condition",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "General Construction/Plumbing",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Illegal Dumping",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Illegal Parking",
+   "n": 14
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Noise",
+   "n": 4
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Noise - Street/Sidewalk",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Noise - Vehicle",
+   "n": 1
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Street Condition",
+   "n": 2
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Street Light Condition",
+   "n": 5
+  },
+  {
+   "board": 3,
+   "borough": "Staten Island",
+   "complaint_type": "Traffic Signal Condition",
+   "n": 1
+  }
+ ],
+ "day": "2026-12-23",
+ "findings": [
+  {
+   "board": 3,
+   "borough": "Brooklyn",
+   "complaint_type": "Illegal Parking",
+   "cost": "0.00260225",
+   "data_starts": "2026-09-26",
+   "day": "2026-12-23",
+   "events": [
+    {
+     "end": "2027-01-14T23:00:00.000",
+     "name": "fish for shabbos",
+     "start": "2026-12-17T00:01:00.000",
+     "type": "Religious Event"
+    }
+   ],
+   "events_state": "complete",
+   "evidence": [
+    {
+     "args": {
+      "days": 60
+     },
+     "excerpt": "{\"series\": [[\"2026-12-12\", 12], [\"2026-12-13\", 26], [\"2026-12-14\", 19], [\"2026-12-15\", 17], [\"2026-12-16\", 130], [\"2026-12-17\", 148], [\"2026-12-18\", 30], [\"2026-12-19\", 24], [\"2026-12-20\", 21], [\"2026-12-21\", 22], [\"2026-12-22\", 42], [\"2026-12-23\", 293]], \"shown\": \"last 12 of 60\"}",
+     "ref": 1,
+     "tool": "series"
+    },
+    {
+     "args": {
+      "by": "descriptor",
+      "top": 6
+     },
+     "excerpt": "[[\"Posted Parking Sign Violation\", 248], [\"Blocked Bike Lane\", 38], [\"Blocked Sidewalk\", 2], [\"Parking Permit Improper Use\", 2], [\"Blocked Hydrant\", 1], [\"Commercial Overnight Parking\", 1]]",
+     "ref": 2,
+     "tool": "breakdown"
+    },
+    {
+     "args": {},
+     "excerpt": "{\"this_district\": 293, \"other_districts\": [{\"borough\": \"Brooklyn\", \"board\": 6, \"count\": 178}, {\"borough\": \"Brooklyn\", \"board\": 2, \"count\": 119}, {\"borough\": \"Brooklyn\", \"board\": 11, \"count\": 103}, {\"borough\": \"Brooklyn\", \"board\": 5, \"count\": 96}], \"shown\": \"first 4 of 10\"}",
+     "ref": 3,
+     "tool": "neighbours"
+    },
+    {
+     "args": {},
+     "excerpt": "{\"precip_mm\": 0.4, \"tmax_c\": 16.4, \"source\": \"forecast_past_days\"}",
+     "ref": 4,
+     "tool": "weather"
+    },
+    {
+     "args": {},
+     "excerpt": "{\"scope\": \"permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it\", \"truncated\": false, \"events\": [], \"shown\": \"first 0 of 1\", \"omitted\": \"no whole item fits here, so none is shown\"}",
+     "ref": 5,
+     "tool": "events"
+    }
+   ],
+   "expected": 38.625,
+   "id": "2026-12-23-brooklyn-3-illegal-parking",
+   "notes": [],
+   "observed": 293,
+   "points": [
+    [
+     40.68856,
+     -73.94316
+    ],
+    [
+     40.68995,
+     -73.95521
+    ],
+    [
+     40.69477,
+     -73.9404
+    ],
+    [
+     40.69477,
+     -73.9404
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.69083,
+     -73.95601
+    ],
+    [
+     40.69262,
+     -73.94062
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.69262,
+     -73.94062
+    ],
+    [
+     40.69228,
+     -73.94344
+    ],
+    [
+     40.69133,
+     -73.95454
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.69103,
+     -73.95433
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69187,
+     -73.9456
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.69133,
+     -73.95454
+    ],
+    [
+     40.69187,
+     -73.9456
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69181,
+     -73.94755
+    ],
+    [
+     40.69101,
+     -73.94145
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69058,
+     -73.95838
+    ],
+    [
+     40.69128,
+     -73.95215
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.6908,
+     -73.95538
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69169,
+     -73.93566
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69209,
+     -73.93218
+    ],
+    [
+     40.693,
+     -73.93703
+    ],
+    [
+     40.69251,
+     -73.93097
+    ],
+    [
+     40.69251,
+     -73.93097
+    ],
+    [
+     40.69394,
+     -73.93423
+    ],
+    [
+     40.69215,
+     -73.93167
+    ],
+    [
+     40.6938,
+     -73.93019
+    ],
+    [
+     40.69244,
+     -73.93561
+    ],
+    [
+     40.69304,
+     -73.93683
+    ],
+    [
+     40.6927,
+     -73.93974
+    ],
+    [
+     40.69197,
+     -73.93321
+    ],
+    [
+     40.69214,
+     -73.93173
+    ],
+    [
+     40.69841,
+     -73.95692
+    ],
+    [
+     40.68966,
+     -73.9532
+    ],
+    [
+     40.69111,
+     -73.94056
+    ],
+    [
+     40.69071,
+     -73.95706
+    ],
+    [
+     40.69181,
+     -73.94755
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.6897,
+     -73.95299
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69262,
+     -73.94062
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.69097,
+     -73.95477
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.6897,
+     -73.95299
+    ],
+    [
+     40.69187,
+     -73.94706
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69083,
+     -73.95601
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69252,
+     -73.94133
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.693,
+     -73.93703
+    ],
+    [
+     40.69271,
+     -73.93967
+    ],
+    [
+     40.69312,
+     -73.9361
+    ],
+    [
+     40.6921,
+     -73.93205
+    ],
+    [
+     40.69303,
+     -73.93689
+    ],
+    [
+     40.69477,
+     -73.9404
+    ],
+    [
+     40.6842,
+     -73.95407
+    ],
+    [
+     40.69111,
+     -73.94056
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.69091,
+     -73.95446
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.6898,
+     -73.95214
+    ],
+    [
+     40.69181,
+     -73.94755
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.6897,
+     -73.95299
+    ],
+    [
+     40.69187,
+     -73.9456
+    ],
+    [
+     40.69231,
+     -73.94328
+    ],
+    [
+     40.69097,
+     -73.95477
+    ],
+    [
+     40.69103,
+     -73.95433
+    ],
+    [
+     40.69133,
+     -73.95454
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.6908,
+     -73.9554
+    ],
+    [
+     40.69192,
+     -73.94561
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.68373,
+     -73.93321
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.6921,
+     -73.93212
+    ],
+    [
+     40.69216,
+     -73.9316
+    ],
+    [
+     40.69206,
+     -73.93244
+    ],
+    [
+     40.6921,
+     -73.93212
+    ],
+    [
+     40.69341,
+     -73.93362
+    ],
+    [
+     40.69198,
+     -73.93314
+    ],
+    [
+     40.6921,
+     -73.93205
+    ],
+    [
+     40.69216,
+     -73.9316
+    ],
+    [
+     40.69325,
+     -73.9341
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.68995,
+     -73.9508
+    ],
+    [
+     40.6908,
+     -73.95538
+    ],
+    [
+     40.69154,
+     -73.94985
+    ],
+    [
+     40.6908,
+     -73.95538
+    ],
+    [
+     40.69228,
+     -73.94344
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.6912,
+     -73.95281
+    ],
+    [
+     40.69187,
+     -73.9456
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.6912,
+     -73.95281
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.6921,
+     -73.93205
+    ],
+    [
+     40.692,
+     -73.93295
+    ],
+    [
+     40.69201,
+     -73.93288
+    ],
+    [
+     40.69251,
+     -73.93097
+    ],
+    [
+     40.693,
+     -73.93703
+    ],
+    [
+     40.69311,
+     -73.93623
+    ],
+    [
+     40.69341,
+     -73.93354
+    ],
+    [
+     40.69341,
+     -73.93375
+    ],
+    [
+     40.69341,
+     -73.93375
+    ],
+    [
+     40.6921,
+     -73.93212
+    ],
+    [
+     40.6842,
+     -73.95407
+    ],
+    [
+     40.68966,
+     -73.9532
+    ],
+    [
+     40.69511,
+     -73.96133
+    ],
+    [
+     40.69111,
+     -73.94056
+    ],
+    [
+     40.69223,
+     -73.94383
+    ],
+    [
+     40.68104,
+     -73.95344
+    ],
+    [
+     40.69075,
+     -73.94378
+    ],
+    [
+     40.69192,
+     -73.94561
+    ],
+    [
+     40.69262,
+     -73.94062
+    ],
+    [
+     40.6908,
+     -73.95538
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69228,
+     -73.94344
+    ],
+    [
+     40.69192,
+     -73.94561
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69221,
+     -73.944
+    ],
+    [
+     40.69249,
+     -73.94158
+    ],
+    [
+     40.69249,
+     -73.94158
+    ],
+    [
+     40.69187,
+     -73.9456
+    ],
+    [
+     40.69041,
+     -73.94677
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.69114,
+     -73.95329
+    ],
+    [
+     40.68894,
+     -73.95944
+    ],
+    [
+     40.6912,
+     -73.95281
+    ],
+    [
+     40.69128,
+     -73.95215
+    ],
+    [
+     40.68104,
+     -73.95344
+    ],
+    [
+     40.69187,
+     -73.9456
+    ],
+    [
+     40.69248,
+     -73.94164
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69133,
+     -73.95454
+    ],
+    [
+     40.69128,
+     -73.95215
+    ],
+    [
+     40.69464,
+     -73.94906
+    ],
+    [
+     40.69456,
+     -73.95425
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69312,
+     -73.9361
+    ],
+    [
+     40.69217,
+     -73.93148
+    ],
+    [
+     40.69217,
+     -73.93148
+    ],
+    [
+     40.69271,
+     -73.93967
+    ],
+    [
+     40.69171,
+     -73.93546
+    ],
+    [
+     40.69294,
+     -73.92812
+    ],
+    [
+     40.69341,
+     -73.93375
+    ],
+    [
+     40.69177,
+     -73.93493
+    ],
+    [
+     40.69214,
+     -73.93173
+    ],
+    [
+     40.69217,
+     -73.93148
+    ],
+    [
+     40.69327,
+     -73.93492
+    ],
+    [
+     40.69198,
+     -73.93314
+    ],
+    [
+     40.69251,
+     -73.93097
+    ],
+    [
+     40.69057,
+     -73.94535
+    ],
+    [
+     40.68966,
+     -73.9532
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69085,
+     -73.95588
+    ],
+    [
+     40.69046,
+     -73.95924
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69081,
+     -73.95621
+    ],
+    [
+     40.69046,
+     -73.95924
+    ],
+    [
+     40.69165,
+     -73.95181
+    ],
+    [
+     40.69222,
+     -73.94394
+    ],
+    [
+     40.69181,
+     -73.94755
+    ],
+    [
+     40.69128,
+     -73.95215
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69107,
+     -73.95398
+    ],
+    [
+     40.69249,
+     -73.94158
+    ],
+    [
+     40.69128,
+     -73.95215
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69128,
+     -73.95215
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.68937,
+     -73.95586
+    ],
+    [
+     40.69054,
+     -73.95873
+    ],
+    [
+     40.69076,
+     -73.95663
+    ],
+    [
+     40.69133,
+     -73.95454
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69251,
+     -73.93097
+    ],
+    [
+     40.69201,
+     -73.93288
+    ],
+    [
+     40.69218,
+     -73.93141
+    ],
+    [
+     40.69111,
+     -73.94056
+    ],
+    [
+     40.68966,
+     -73.9532
+    ],
+    [
+     40.69068,
+     -73.94536
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69019,
+     -73.94853
+    ],
+    [
+     40.69107,
+     -73.95398
+    ],
+    [
+     40.6897,
+     -73.95299
+    ],
+    [
+     40.69228,
+     -73.94344
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69141,
+     -73.95109
+    ],
+    [
+     40.6908,
+     -73.95538
+    ],
+    [
+     40.69187,
+     -73.94706
+    ],
+    [
+     40.69181,
+     -73.94755
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.69266,
+     -73.94006
+    ],
+    [
+     40.69076,
+     -73.95663
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69218,
+     -73.94428
+    ],
+    [
+     40.69314,
+     -73.95451
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69312,
+     -73.9361
+    ],
+    [
+     40.69197,
+     -73.93321
+    ],
+    [
+     40.69204,
+     -73.93263
+    ],
+    [
+     40.69312,
+     -73.9361
+    ],
+    [
+     40.692,
+     -73.93384
+    ],
+    [
+     40.69361,
+     -73.93186
+    ],
+    [
+     40.69282,
+     -73.93876
+    ],
+    [
+     40.69372,
+     -73.93091
+    ],
+    [
+     40.69207,
+     -73.93237
+    ],
+    [
+     40.69218,
+     -73.93141
+    ],
+    [
+     40.69216,
+     -73.9316
+    ],
+    [
+     40.69233,
+     -73.93009
+    ],
+    [
+     40.69364,
+     -73.93157
+    ],
+    [
+     40.69107,
+     -73.93452
+    ],
+    [
+     40.691,
+     -73.94255
+    ],
+    [
+     40.68966,
+     -73.9532
+    ],
+    [
+     40.68966,
+     -73.9532
+    ],
+    [
+     40.69361,
+     -73.95143
+    ],
+    [
+     40.69477,
+     -73.9404
+    ],
+    [
+     40.69048,
+     -73.95924
+    ],
+    [
+     40.69192,
+     -73.94561
+    ],
+    [
+     40.69187,
+     -73.9456
+    ],
+    [
+     40.69226,
+     -73.94355
+    ],
+    [
+     40.69247,
+     -73.94282
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69091,
+     -73.95446
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.68104,
+     -73.95344
+    ],
+    [
+     40.6908,
+     -73.95538
+    ],
+    [
+     40.69165,
+     -73.95181
+    ],
+    [
+     40.68899,
+     -73.95895
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.6908,
+     -73.9554
+    ],
+    [
+     40.69228,
+     -73.94339
+    ],
+    [
+     40.69141,
+     -73.95109
+    ],
+    [
+     40.69193,
+     -73.9465
+    ],
+    [
+     40.69103,
+     -73.95433
+    ],
+    [
+     40.67841,
+     -73.94053
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.69355,
+     -73.93254
+    ],
+    [
+     40.68862,
+     -73.93915
+    ],
+    [
+     40.69278,
+     -73.9391
+    ],
+    [
+     40.69325,
+     -73.9341
+    ],
+    [
+     40.69203,
+     -73.93269
+    ],
+    [
+     40.69251,
+     -73.93097
+    ],
+    [
+     40.6936,
+     -73.93193
+    ],
+    [
+     40.69271,
+     -73.93967
+    ],
+    [
+     40.69201,
+     -73.93288
+    ],
+    [
+     40.69352,
+     -73.93259
+    ],
+    [
+     40.69312,
+     -73.9361
+    ]
+   ],
+   "q": 1.2941797791870431e-18,
+   "ratio": 7.585760517799352,
+   "series": [
+    [
+     "2026-09-26",
+     20
+    ],
+    [
+     "2026-09-27",
+     10
+    ],
+    [
+     "2026-09-28",
+     23
+    ],
+    [
+     "2026-09-29",
+     18
+    ],
+    [
+     "2026-09-30",
+     25
+    ],
+    [
+     "2026-10-01",
+     32
+    ],
+    [
+     "2026-10-02",
+     34
+    ],
+    [
+     "2026-10-03",
+     12
+    ],
+    [
+     "2026-10-04",
+     11
+    ],
+    [
+     "2026-10-05",
+     26
+    ],
+    [
+     "2026-10-06",
+     24
+    ],
+    [
+     "2026-10-07",
+     25
+    ],
+    [
+     "2026-10-08",
+     25
+    ],
+    [
+     "2026-10-09",
+     19
+    ],
+    [
+     "2026-10-10",
+     17
+    ],
+    [
+     "2026-10-11",
+     8
+    ],
+    [
+     "2026-10-12",
+     19
+    ],
+    [
+     "2026-10-13",
+     30
+    ],
+    [
+     "2026-10-14",
+     17
+    ],
+    [
+     "2026-10-15",
+     24
+    ],
+    [
+     "2026-10-16",
+     27
+    ],
+    [
+     "2026-10-17",
+     7
+    ],
+    [
+     "2026-10-18",
+     16
+    ],
+    [
+     "2026-10-19",
+     12
+    ],
+    [
+     "2026-10-20",
+     25
+    ],
+    [
+     "2026-10-21",
+     16
+    ],
+    [
+     "2026-10-22",
+     21
+    ],
+    [
+     "2026-10-23",
+     18
+    ],
+    [
+     "2026-10-24",
+     13
+    ],
+    [
+     "2026-10-25",
+     19
+    ],
+    [
+     "2026-10-26",
+     26
+    ],
+    [
+     "2026-10-27",
+     24
+    ],
+    [
+     "2026-10-28",
+     16
+    ],
+    [
+     "2026-10-29",
+     33
+    ],
+    [
+     "2026-10-30",
+     19
+    ],
+    [
+     "2026-10-31",
+     19
+    ],
+    [
+     "2026-11-01",
+     27
+    ],
+    [
+     "2026-11-02",
+     43
+    ],
+    [
+     "2026-11-03",
+     28
+    ],
+    [
+     "2026-11-04",
+     58
+    ],
+    [
+     "2026-11-05",
+     62
+    ],
+    [
+     "2026-11-06",
+     39
+    ],
+    [
+     "2026-11-07",
+     10
+    ],
+    [
+     "2026-11-08",
+     23
+    ],
+    [
+     "2026-11-09",
+     27
+    ],
+    [
+     "2026-11-10",
+     35
+    ],
+    [
+     "2026-11-11",
+     17
+    ],
+    [
+     "2026-11-12",
+     25
+    ],
+    [
+     "2026-11-13",
+     20
+    ],
+    [
+     "2026-11-14",
+     18
+    ],
+    [
+     "2026-11-15",
+     18
+    ],
+    [
+     "2026-11-16",
+     23
+    ],
+    [
+     "2026-11-17",
+     21
+    ],
+    [
+     "2026-11-18",
+     23
+    ],
+    [
+     "2026-11-19",
+     23
+    ],
+    [
+     "2026-11-20",
+     31
+    ],
+    [
+     "2026-11-21",
+     16
+    ],
+    [
+     "2026-11-22",
+     24
+    ],
+    [
+     "2026-11-23",
+     32
+    ],
+    [
+     "2026-11-24",
+     24
+    ],
+    [
+     "2026-11-25",
+     18
+    ],
+    [
+     "2026-11-26",
+     14
+    ],
+    [
+     "2026-11-27",
+     26
+    ],
+    [
+     "2026-11-28",
+     19
+    ],
+    [
+     "2026-11-29",
+     14
+    ],
+    [
+     "2026-11-30",
+     23
+    ],
+    [
+     "2026-12-01",
+     24
+    ],
+    [
+     "2026-12-02",
+     30
+    ],
+    [
+     "2026-12-03",
+     36
+    ],
+    [
+     "2026-12-04",
+     21
+    ],
+    [
+     "2026-12-05",
+     12
+    ],
+    [
+     "2026-12-06",
+     22
+    ],
+    [
+     "2026-12-07",
+     29
+    ],
+    [
+     "2026-12-08",
+     23
+    ],
+    [
+     "2026-12-09",
+     18
+    ],
+    [
+     "2026-12-10",
+     20
+    ],
+    [
+     "2026-12-11",
+     26
+    ],
+    [
+     "2026-12-12",
+     12
+    ],
+    [
+     "2026-12-13",
+     26
+    ],
+    [
+     "2026-12-14",
+     19
+    ],
+    [
+     "2026-12-15",
+     17
+    ],
+    [
+     "2026-12-16",
+     130
+    ],
+    [
+     "2026-12-17",
+     148
+    ],
+    [
+     "2026-12-18",
+     30
+    ],
+    [
+     "2026-12-19",
+     24
+    ],
+    [
+     "2026-12-20",
+     21
+    ],
+    [
+     "2026-12-21",
+     22
+    ],
+    [
+     "2026-12-22",
+     42
+    ],
+    [
+     "2026-12-23",
+     293
+    ]
+   ],
+   "status": "investigated",
+   "summary": "On 2026-12-23 there were 293 Illegal Parking requests in Brooklyn CD 3 (ref 1: 293). The spike was associated with \u201cPosted Parking Sign Violation\u201d reports (248 of 293; ref 2) and coincided with a permitted religious event spanning 2026-12-17\u20132027-01-14 (ref 5). Weather that day was light rain 0.4 mm and high 16.4\u00b0C (ref 4); the count (293) exceeded the next-highest Brooklyn district that day (178; ref 3).",
+   "trace": [
+    {
+     "call": 1,
+     "cost": "0.00042725",
+     "finish_reason": "tool_calls",
+     "messages": [
+      {
+       "content": "You look into one unusual day in the public NYC 311 service-request data: one complaint type in one community district had far more requests than the usual for that weekday. Use the tools to look at the day, then write a short finding with submit_finding.\n\nTools: series (daily counts), breakdown (the day's requests split by descriptor, zip code, hour, agency, location type or status), neighbours (the same complaint type that day in other districts), weather (rain and the day's high at Central Park) and events (permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it).\n\nRules for the finding:\n- Say what the spike is associated with, using only what the tools returned. Use the words \"associated with\" or \"coincided with\". Never write any of these: \"caused\", \"causing\", \"cause of\", \"because of\", \"due to\", \"owing to\", \"led to\", \"leads to\", \"leading to\", \"result of\", \"resulted in\", \"results in\", \"as a result\", \"triggered by\". A submission containing one is refused.\n- Any comparison (above, below, more, fewer, unusual, a surge, a spike) states both numbers it compares, taken from the tool results, such as \"58 against about 19 usual\".\n- If the tools show nothing that goes with the spike, say so plainly. Do not guess.\n- Two to four plain sentences, under 450 characters (a summary over 600 is refused), with the numbers you rely on.\n- Every tool result begins \"ref <n>:\", a number. evidence lists the numbers of the tool calls the summary relies on, for example [1, 3]. You can cite only results you have already read, so call the tools first and submit in a later reply: a submission in the same reply as new tool calls cannot cite them. Set wording_check to true only after you re-read the summary for the banned words.\nEvery reply you send, including errors, uses up one of a small number of calls; when two remain you must submit.",
+       "role": "system"
+      },
+      {
+       "content": "Date 2026-12-23 (Wednesday). Illegal Parking in Brooklyn community district 3: 293 requests, against about 38.6 usual for that weekday (7.6 times). You have 5 calls in all; each reply uses one. Read the tool results, then submit in a separate reply.",
+       "role": "user"
+      }
+     ],
+     "reply": {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"days\": 60}",
+         "name": "series"
+        },
+        "id": "call_BsdPVqG1Vl8n49r4TdE7IGSg",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{\"by\": \"descriptor\", \"top\": 6}",
+         "name": "breakdown"
+        },
+        "id": "call_LcMs1JXRnJFhn3IMIqg16kMh",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{}",
+         "name": "neighbours"
+        },
+        "id": "call_RE0loMQEQyxfHK7TZQxDE8Vg",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{}",
+         "name": "weather"
+        },
+        "id": "call_F6bANeeJmLDzkgSON8Wdq4Xo",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{}",
+         "name": "events"
+        },
+        "id": "call_WOtZTrVJ7WVyY8aUKUBM4ANz",
+        "type": "function"
+       }
+      ]
+     },
+     "tool_results": [
+      {
+       "content": "ref 1: {\"series\": [[\"2026-10-25\", 19], [\"2026-10-26\", 26], [\"2026-10-27\", 24], [\"2026-10-28\", 16], [\"2026-10-29\", 33], [\"2026-10-30\", 19], [\"2026-10-31\", 19], [\"2026-11-01\", 27], [\"2026-11-02\", 43], [\"2026-11-03\", 28], [\"2026-11-04\", 58], [\"2026-11-05\", 62], [\"2026-11-06\", 39], [\"2026-11-07\", 10], [\"2026-11-08\", 23], [\"2026-11-09\", 27], [\"2026-11-10\", 35], [\"2026-11-11\", 17], [\"2026-11-12\", 25], [\"2026-11-13\", 20], [\"2026-11-14\", 18], [\"2026-11-15\", 18], [\"2026-11-16\", 23], [\"2026-11-17\", 21], [\"2026-11-18\", 23], [\"2026-11-19\", 23], [\"2026-11-20\", 31], [\"2026-11-21\", 16], [\"2026-11-22\", 24], [\"2026-11-23\", 32], [\"2026-11-24\", 24], [\"2026-11-25\", 18], [\"2026-11-26\", 14], [\"2026-11-27\", 26], [\"2026-11-28\", 19], [\"2026-11-29\", 14], [\"2026-11-30\", 23], [\"2026-12-01\", 24], [\"2026-12-02\", 30], [\"2026-12-03\", 36], [\"2026-12-04\", 21], [\"2026-12-05\", 12], [\"2026-12-06\", 22], [\"2026-12-07\", 29], [\"2026-12-08\", 23], [\"2026-12-09\", 18], [\"2026-12-10\", 20], [\"2026-12-11\", 26], [\"2026-12-12\", 12], [\"2026-12-13\", 26], [\"2026-12-14\", 19], [\"2026-12-15\", 17], [\"2026-12-16\", 130], [\"2026-12-17\", 148], [\"2026-12-18\", 30], [\"2026-12-19\", 24], [\"2026-12-20\", 21], [\"2026-12-21\", 22], [\"2026-12-22\", 42], [\"2026-12-23\", 293]]}",
+       "name": "series"
+      },
+      {
+       "content": "ref 2: [[\"Posted Parking Sign Violation\", 248], [\"Blocked Bike Lane\", 38], [\"Blocked Sidewalk\", 2], [\"Parking Permit Improper Use\", 2], [\"Blocked Hydrant\", 1], [\"Commercial Overnight Parking\", 1]]",
+       "name": "breakdown"
+      },
+      {
+       "content": "ref 3: {\"this_district\": 293, \"other_districts\": [{\"borough\": \"Brooklyn\", \"board\": 6, \"count\": 178}, {\"borough\": \"Brooklyn\", \"board\": 2, \"count\": 119}, {\"borough\": \"Brooklyn\", \"board\": 11, \"count\": 103}, {\"borough\": \"Brooklyn\", \"board\": 5, \"count\": 96}, {\"borough\": \"Brooklyn\", \"board\": 10, \"count\": 93}, {\"borough\": \"Queens\", \"board\": 5, \"count\": 84}, {\"borough\": \"Brooklyn\", \"board\": 8, \"count\": 82}, {\"borough\": \"Queens\", \"board\": 1, \"count\": 69}, {\"borough\": \"Brooklyn\", \"board\": 15, \"count\": 61}, {\"borough\": \"Queens\", \"board\": 10, \"count\": 56}]}",
+       "name": "neighbours"
+      },
+      {
+       "content": "ref 4: {\"precip_mm\": 0.4, \"tmax_c\": 16.4, \"source\": \"forecast_past_days\"}",
+       "name": "weather"
+      },
+      {
+       "content": "ref 5: {\"scope\": \"permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it\", \"truncated\": false, \"events\": [{\"name\": \"fish for shabbos\", \"type\": \"Religious Event\", \"start\": \"2026-12-17T00:01:00.000\", \"end\": \"2027-01-14T23:00:00.000\"}]}",
+       "name": "events"
+      }
+     ],
+     "usage": {
+      "input": 1005,
+      "output": 88
+     }
+    },
+    {
+     "call": 2,
+     "cost": "0.002175",
+     "finish_reason": "tool_calls",
+     "messages": [
+      {
+       "content": "You look into one unusual day in the public NYC 311 service-request data: one complaint type in one community district had far more requests than the usual for that weekday. Use the tools to look at the day, then write a short finding with submit_finding.\n\nTools: series (daily counts), breakdown (the day's requests split by descriptor, zip code, hour, agency, location type or status), neighbours (the same complaint type that day in other districts), weather (rain and the day's high at Central Park) and events (permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it).\n\nRules for the finding:\n- Say what the spike is associated with, using only what the tools returned. Use the words \"associated with\" or \"coincided with\". Never write any of these: \"caused\", \"causing\", \"cause of\", \"because of\", \"due to\", \"owing to\", \"led to\", \"leads to\", \"leading to\", \"result of\", \"resulted in\", \"results in\", \"as a result\", \"triggered by\". A submission containing one is refused.\n- Any comparison (above, below, more, fewer, unusual, a surge, a spike) states both numbers it compares, taken from the tool results, such as \"58 against about 19 usual\".\n- If the tools show nothing that goes with the spike, say so plainly. Do not guess.\n- Two to four plain sentences, under 450 characters (a summary over 600 is refused), with the numbers you rely on.\n- Every tool result begins \"ref <n>:\", a number. evidence lists the numbers of the tool calls the summary relies on, for example [1, 3]. You can cite only results you have already read, so call the tools first and submit in a later reply: a submission in the same reply as new tool calls cannot cite them. Set wording_check to true only after you re-read the summary for the banned words.\nEvery reply you send, including errors, uses up one of a small number of calls; when two remain you must submit.",
+       "role": "system"
+      },
+      {
+       "content": "Date 2026-12-23 (Wednesday). Illegal Parking in Brooklyn community district 3: 293 requests, against about 38.6 usual for that weekday (7.6 times). You have 5 calls in all; each reply uses one. Read the tool results, then submit in a separate reply.",
+       "role": "user"
+      },
+      {
+       "role": "assistant",
+       "tool_calls": [
+        {
+         "function": {
+          "arguments": "{\"days\": 60}",
+          "name": "series"
+         },
+         "id": "call_BsdPVqG1Vl8n49r4TdE7IGSg",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{\"by\": \"descriptor\", \"top\": 6}",
+          "name": "breakdown"
+         },
+         "id": "call_LcMs1JXRnJFhn3IMIqg16kMh",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{}",
+          "name": "neighbours"
+         },
+         "id": "call_RE0loMQEQyxfHK7TZQxDE8Vg",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{}",
+          "name": "weather"
+         },
+         "id": "call_F6bANeeJmLDzkgSON8Wdq4Xo",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{}",
+          "name": "events"
+         },
+         "id": "call_WOtZTrVJ7WVyY8aUKUBM4ANz",
+         "type": "function"
+        }
+       ]
+      },
+      {
+       "content": "ref 1: {\"series\": [[\"2026-10-25\", 19], [\"2026-10-26\", 26], [\"2026-10-27\", 24], [\"2026-10-28\", 16], [\"2026-10-29\", 33], [\"2026-10-30\", 19], [\"2026-10-31\", 19], [\"2026-11-01\", 27], [\"2026-11-02\", 43], [\"2026-11-03\", 28], [\"2026-11-04\", 58], [\"2026-11-05\", 62], [\"2026-11-06\", 39], [\"2026-11-07\", 10], [\"2026-11-08\", 23], [\"2026-11-09\", 27], [\"2026-11-10\", 35], [\"2026-11-11\", 17], [\"2026-11-12\", 25], [\"2026-11-13\", 20], [\"2026-11-14\", 18], [\"2026-11-15\", 18], [\"2026-11-16\", 23], [\"2026-11-17\", 21], [\"2026-11-18\", 23], [\"2026-11-19\", 23], [\"2026-11-20\", 31], [\"2026-11-21\", 16], [\"2026-11-22\", 24], [\"2026-11-23\", 32], [\"2026-11-24\", 24], [\"2026-11-25\", 18], [\"2026-11-26\", 14], [\"2026-11-27\", 26], [\"2026-11-28\", 19], [\"2026-11-29\", 14], [\"2026-11-30\", 23], [\"2026-12-01\", 24], [\"2026-12-02\", 30], [\"2026-12-03\", 36], [\"2026-12-04\", 21], [\"2026-12-05\", 12], [\"2026-12-06\", 22], [\"2026-12-07\", 29], [\"2026-12-08\", 23], [\"2026-12-09\", 18], [\"2026-12-10\", 20], [\"2026-12-11\", 26], [\"2026-12-12\", 12], [\"2026-12-13\", 26], [\"2026-12-14\", 19], [\"2026-12-15\", 17], [\"2026-12-16\", 130], [\"2026-12-17\", 148], [\"2026-12-18\", 30], [\"2026-12-19\", 24], [\"2026-12-20\", 21], [\"2026-12-21\", 22], [\"2026-12-22\", 42], [\"2026-12-23\", 293]]}",
+       "role": "tool",
+       "tool_call_id": "call_BsdPVqG1Vl8n49r4TdE7IGSg"
+      },
+      {
+       "content": "ref 2: [[\"Posted Parking Sign Violation\", 248], [\"Blocked Bike Lane\", 38], [\"Blocked Sidewalk\", 2], [\"Parking Permit Improper Use\", 2], [\"Blocked Hydrant\", 1], [\"Commercial Overnight Parking\", 1]]",
+       "role": "tool",
+       "tool_call_id": "call_LcMs1JXRnJFhn3IMIqg16kMh"
+      },
+      {
+       "content": "ref 3: {\"this_district\": 293, \"other_districts\": [{\"borough\": \"Brooklyn\", \"board\": 6, \"count\": 178}, {\"borough\": \"Brooklyn\", \"board\": 2, \"count\": 119}, {\"borough\": \"Brooklyn\", \"board\": 11, \"count\": 103}, {\"borough\": \"Brooklyn\", \"board\": 5, \"count\": 96}, {\"borough\": \"Brooklyn\", \"board\": 10, \"count\": 93}, {\"borough\": \"Queens\", \"board\": 5, \"count\": 84}, {\"borough\": \"Brooklyn\", \"board\": 8, \"count\": 82}, {\"borough\": \"Queens\", \"board\": 1, \"count\": 69}, {\"borough\": \"Brooklyn\", \"board\": 15, \"count\": 61}, {\"borough\": \"Queens\", \"board\": 10, \"count\": 56}]}",
+       "role": "tool",
+       "tool_call_id": "call_RE0loMQEQyxfHK7TZQxDE8Vg"
+      },
+      {
+       "content": "ref 4: {\"precip_mm\": 0.4, \"tmax_c\": 16.4, \"source\": \"forecast_past_days\"}",
+       "role": "tool",
+       "tool_call_id": "call_F6bANeeJmLDzkgSON8Wdq4Xo"
+      },
+      {
+       "content": "ref 5: {\"scope\": \"permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it\", \"truncated\": false, \"events\": [{\"name\": \"fish for shabbos\", \"type\": \"Religious Event\", \"start\": \"2026-12-17T00:01:00.000\", \"end\": \"2027-01-14T23:00:00.000\"}]}\nYou have 4 calls left.",
+       "role": "tool",
+       "tool_call_id": "call_WOtZTrVJ7WVyY8aUKUBM4ANz"
+      }
+     ],
+     "reply": {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"summary\":\"On 2026-12-23 there were 293 Illegal Parking requests in Brooklyn CD 3 (ref 1: 293). The spike was associated with \u201cPosted Parking Sign Violation\u201d reports (248 of 293; ref 2) and coincided with a permitted religious event spanning 2026-12-17\u20132027-01-14 (ref 5). Weather that day was light rain 0.4 mm and high 16.4\u00b0C (ref 4); the count (293) exceeded the next-highest Brooklyn district that day (178; ref 3).\",\"evidence\":[1,2,3,4,5],\"wording_check\":true}",
+         "name": "submit_finding"
+        },
+        "id": "call_qA8MFCgWIntWvHdK5t2htNmA",
+        "type": "function"
+       }
+      ]
+     },
+     "tool_results": [
+      {
+       "content": "accepted",
+       "name": "submit_finding"
+      }
+     ],
+     "usage": {
+      "input": 2260,
+      "output": 805
+     }
+    }
+   ],
+   "weather": {
+    "precip_mm": 0.4,
+    "source": "forecast_past_days",
+    "tmax_c": 16.4
+   }
+  },
+  {
+   "board": 8,
+   "borough": "Queens",
+   "complaint_type": "Noise",
+   "cost": "0.002861",
+   "data_starts": "2026-09-26",
+   "day": "2026-12-23",
+   "events": [],
+   "events_state": "complete",
+   "evidence": [
+    {
+     "args": {
+      "by": "descriptor",
+      "top": 6
+     },
+     "excerpt": "[[\"Alarm\", 60]]",
+     "ref": 2,
+     "tool": "breakdown"
+    },
+    {
+     "args": {},
+     "excerpt": "{\"this_district\": 60, \"other_districts\": [{\"borough\": \"Manhattan\", \"board\": 8, \"count\": 17}, {\"borough\": \"Brooklyn\", \"board\": 6, \"count\": 16}, {\"borough\": \"Manhattan\", \"board\": 6, \"count\": 14}, {\"borough\": \"Queens\", \"board\": 1, \"count\": 11}], \"shown\": \"first 4 of 10\"}",
+     "ref": 3,
+     "tool": "neighbours"
+    },
+    {
+     "args": {},
+     "excerpt": "{\"precip_mm\": 0.4, \"tmax_c\": 16.4, \"source\": \"forecast_past_days\"}",
+     "ref": 4,
+     "tool": "weather"
+    },
+    {
+     "args": {},
+     "excerpt": "{\"scope\": \"permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it\", \"truncated\": false, \"events\": []}",
+     "ref": 5,
+     "tool": "events"
+    }
+   ],
+   "expected": 9.125,
+   "id": "2026-12-23-queens-8-noise",
+   "notes": [],
+   "observed": 60,
+   "points": [
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72033,
+     -73.80776
+    ],
+    [
+     40.72304,
+     -73.80802
+    ],
+    [
+     40.72033,
+     -73.80776
+    ],
+    [
+     40.72239,
+     -73.80953
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.7204,
+     -73.7979
+    ],
+    [
+     40.72304,
+     -73.80802
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.7204,
+     -73.7979
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.7301,
+     -73.81091
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.7301,
+     -73.81091
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72492,
+     -73.80488
+    ],
+    [
+     40.7204,
+     -73.7979
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.7204,
+     -73.7979
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72304,
+     -73.80802
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72492,
+     -73.80488
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.7301,
+     -73.81091
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.72304,
+     -73.80802
+    ],
+    [
+     40.7301,
+     -73.81091
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.7301,
+     -73.81091
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.71725,
+     -73.80343
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ],
+    [
+     40.72196,
+     -73.8097
+    ]
+   ],
+   "q": 0.030897668411463308,
+   "ratio": 6.575342465753424,
+   "series": [
+    [
+     "2026-09-26",
+     1
+    ],
+    [
+     "2026-09-27",
+     2
+    ],
+    [
+     "2026-09-28",
+     4
+    ],
+    [
+     "2026-09-29",
+     10
+    ],
+    [
+     "2026-09-30",
+     6
+    ],
+    [
+     "2026-10-01",
+     4
+    ],
+    [
+     "2026-10-02",
+     10
+    ],
+    [
+     "2026-10-03",
+     1
+    ],
+    [
+     "2026-10-04",
+     2
+    ],
+    [
+     "2026-10-05",
+     8
+    ],
+    [
+     "2026-10-06",
+     16
+    ],
+    [
+     "2026-10-07",
+     19
+    ],
+    [
+     "2026-10-08",
+     5
+    ],
+    [
+     "2026-10-09",
+     14
+    ],
+    [
+     "2026-10-10",
+     2
+    ],
+    [
+     "2026-10-11",
+     0
+    ],
+    [
+     "2026-10-12",
+     4
+    ],
+    [
+     "2026-10-13",
+     4
+    ],
+    [
+     "2026-10-14",
+     13
+    ],
+    [
+     "2026-10-15",
+     8
+    ],
+    [
+     "2026-10-16",
+     6
+    ],
+    [
+     "2026-10-17",
+     4
+    ],
+    [
+     "2026-10-18",
+     4
+    ],
+    [
+     "2026-10-19",
+     2
+    ],
+    [
+     "2026-10-20",
+     4
+    ],
+    [
+     "2026-10-21",
+     3
+    ],
+    [
+     "2026-10-22",
+     9
+    ],
+    [
+     "2026-10-23",
+     5
+    ],
+    [
+     "2026-10-24",
+     1
+    ],
+    [
+     "2026-10-25",
+     3
+    ],
+    [
+     "2026-10-26",
+     2
+    ],
+    [
+     "2026-10-27",
+     7
+    ],
+    [
+     "2026-10-28",
+     7
+    ],
+    [
+     "2026-10-29",
+     3
+    ],
+    [
+     "2026-10-30",
+     3
+    ],
+    [
+     "2026-10-31",
+     3
+    ],
+    [
+     "2026-11-01",
+     8
+    ],
+    [
+     "2026-11-02",
+     2
+    ],
+    [
+     "2026-11-03",
+     3
+    ],
+    [
+     "2026-11-04",
+     1
+    ],
+    [
+     "2026-11-05",
+     6
+    ],
+    [
+     "2026-11-06",
+     5
+    ],
+    [
+     "2026-11-07",
+     3
+    ],
+    [
+     "2026-11-08",
+     1
+    ],
+    [
+     "2026-11-09",
+     4
+    ],
+    [
+     "2026-11-10",
+     2
+    ],
+    [
+     "2026-11-11",
+     3
+    ],
+    [
+     "2026-11-12",
+     2
+    ],
+    [
+     "2026-11-13",
+     4
+    ],
+    [
+     "2026-11-14",
+     0
+    ],
+    [
+     "2026-11-15",
+     2
+    ],
+    [
+     "2026-11-16",
+     2
+    ],
+    [
+     "2026-11-17",
+     0
+    ],
+    [
+     "2026-11-18",
+     3
+    ],
+    [
+     "2026-11-19",
+     0
+    ],
+    [
+     "2026-11-20",
+     1
+    ],
+    [
+     "2026-11-21",
+     2
+    ],
+    [
+     "2026-11-22",
+     1
+    ],
+    [
+     "2026-11-23",
+     0
+    ],
+    [
+     "2026-11-24",
+     0
+    ],
+    [
+     "2026-11-25",
+     7
+    ],
+    [
+     "2026-11-26",
+     1
+    ],
+    [
+     "2026-11-27",
+     1
+    ],
+    [
+     "2026-11-28",
+     1
+    ],
+    [
+     "2026-11-29",
+     2
+    ],
+    [
+     "2026-11-30",
+     13
+    ],
+    [
+     "2026-12-01",
+     8
+    ],
+    [
+     "2026-12-02",
+     6
+    ],
+    [
+     "2026-12-03",
+     2
+    ],
+    [
+     "2026-12-04",
+     10
+    ],
+    [
+     "2026-12-05",
+     6
+    ],
+    [
+     "2026-12-06",
+     7
+    ],
+    [
+     "2026-12-07",
+     26
+    ],
+    [
+     "2026-12-08",
+     8
+    ],
+    [
+     "2026-12-09",
+     22
+    ],
+    [
+     "2026-12-10",
+     34
+    ],
+    [
+     "2026-12-11",
+     28
+    ],
+    [
+     "2026-12-12",
+     17
+    ],
+    [
+     "2026-12-13",
+     34
+    ],
+    [
+     "2026-12-14",
+     9
+    ],
+    [
+     "2026-12-15",
+     16
+    ],
+    [
+     "2026-12-16",
+     24
+    ],
+    [
+     "2026-12-17",
+     20
+    ],
+    [
+     "2026-12-18",
+     21
+    ],
+    [
+     "2026-12-19",
+     12
+    ],
+    [
+     "2026-12-20",
+     34
+    ],
+    [
+     "2026-12-21",
+     69
+    ],
+    [
+     "2026-12-22",
+     34
+    ],
+    [
+     "2026-12-23",
+     60
+    ]
+   ],
+   "status": "investigated",
+   "summary": "On 2026-12-23 the Noise spike in Queens CD 8 was associated with descriptor \"Alarm\" (60 requests). The 60 requests compared with 17 in the next-highest district that day. The day had light rain (0.4 mm) and a 16.4\u00b0C high and there were no permitted events listing the district that span the day.",
+   "trace": [
+    {
+     "call": 1,
+     "cost": "0.000939",
+     "finish_reason": "tool_calls",
+     "messages": [
+      {
+       "content": "You look into one unusual day in the public NYC 311 service-request data: one complaint type in one community district had far more requests than the usual for that weekday. Use the tools to look at the day, then write a short finding with submit_finding.\n\nTools: series (daily counts), breakdown (the day's requests split by descriptor, zip code, hour, agency, location type or status), neighbours (the same complaint type that day in other districts), weather (rain and the day's high at Central Park) and events (permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it).\n\nRules for the finding:\n- Say what the spike is associated with, using only what the tools returned. Use the words \"associated with\" or \"coincided with\". Never write any of these: \"caused\", \"causing\", \"cause of\", \"because of\", \"due to\", \"owing to\", \"led to\", \"leads to\", \"leading to\", \"result of\", \"resulted in\", \"results in\", \"as a result\", \"triggered by\". A submission containing one is refused.\n- Any comparison (above, below, more, fewer, unusual, a surge, a spike) states both numbers it compares, taken from the tool results, such as \"58 against about 19 usual\".\n- If the tools show nothing that goes with the spike, say so plainly. Do not guess.\n- Two to four plain sentences, under 450 characters (a summary over 600 is refused), with the numbers you rely on.\n- Every tool result begins \"ref <n>:\", a number. evidence lists the numbers of the tool calls the summary relies on, for example [1, 3]. You can cite only results you have already read, so call the tools first and submit in a later reply: a submission in the same reply as new tool calls cannot cite them. Set wording_check to true only after you re-read the summary for the banned words.\nEvery reply you send, including errors, uses up one of a small number of calls; when two remain you must submit.",
+       "role": "system"
+      },
+      {
+       "content": "Date 2026-12-23 (Wednesday). Noise in Queens community district 8: 60 requests, against about 9.1 usual for that weekday (6.6 times). You have 5 calls in all; each reply uses one. Read the tool results, then submit in a separate reply.",
+       "role": "user"
+      }
+     ],
+     "reply": {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"days\": 60}",
+         "name": "series"
+        },
+        "id": "call_zGDwInX5pL9XRppUtEJpR6MY",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{\"by\": \"descriptor\", \"top\": 6}",
+         "name": "breakdown"
+        },
+        "id": "call_vsem6iv4Gs2v2Yfm6M4Bv5Az",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{}",
+         "name": "neighbours"
+        },
+        "id": "call_BPLb7uS5bfStayYwA9eehAgf",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{}",
+         "name": "weather"
+        },
+        "id": "call_pDGgk9JbWpMknIJHBViPAxq4",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{}",
+         "name": "events"
+        },
+        "id": "call_MNK64esDnUGp5WRgqNXQWe0N",
+        "type": "function"
+       }
+      ]
+     },
+     "tool_results": [
+      {
+       "content": "ref 1: {\"series\": [[\"2026-10-25\", 3], [\"2026-10-26\", 2], [\"2026-10-27\", 7], [\"2026-10-28\", 7], [\"2026-10-29\", 3], [\"2026-10-30\", 3], [\"2026-10-31\", 3], [\"2026-11-01\", 8], [\"2026-11-02\", 2], [\"2026-11-03\", 3], [\"2026-11-04\", 1], [\"2026-11-05\", 6], [\"2026-11-06\", 5], [\"2026-11-07\", 3], [\"2026-11-08\", 1], [\"2026-11-09\", 4], [\"2026-11-10\", 2], [\"2026-11-11\", 3], [\"2026-11-12\", 2], [\"2026-11-13\", 4], [\"2026-11-14\", 0], [\"2026-11-15\", 2], [\"2026-11-16\", 2], [\"2026-11-17\", 0], [\"2026-11-18\", 3], [\"2026-11-19\", 0], [\"2026-11-20\", 1], [\"2026-11-21\", 2], [\"2026-11-22\", 1], [\"2026-11-23\", 0], [\"2026-11-24\", 0], [\"2026-11-25\", 7], [\"2026-11-26\", 1], [\"2026-11-27\", 1], [\"2026-11-28\", 1], [\"2026-11-29\", 2], [\"2026-11-30\", 13], [\"2026-12-01\", 8], [\"2026-12-02\", 6], [\"2026-12-03\", 2], [\"2026-12-04\", 10], [\"2026-12-05\", 6], [\"2026-12-06\", 7], [\"2026-12-07\", 26], [\"2026-12-08\", 8], [\"2026-12-09\", 22], [\"2026-12-10\", 34], [\"2026-12-11\", 28], [\"2026-12-12\", 17], [\"2026-12-13\", 34], [\"2026-12-14\", 9], [\"2026-12-15\", 16], [\"2026-12-16\", 24], [\"2026-12-17\", 20], [\"2026-12-18\", 21], [\"2026-12-19\", 12], [\"2026-12-20\", 34], [\"2026-12-21\", 69], [\"2026-12-22\", 34], [\"2026-12-23\", 60]]}",
+       "name": "series"
+      },
+      {
+       "content": "ref 2: [[\"Alarm\", 60]]",
+       "name": "breakdown"
+      },
+      {
+       "content": "ref 3: {\"this_district\": 60, \"other_districts\": [{\"borough\": \"Manhattan\", \"board\": 8, \"count\": 17}, {\"borough\": \"Brooklyn\", \"board\": 6, \"count\": 16}, {\"borough\": \"Manhattan\", \"board\": 6, \"count\": 14}, {\"borough\": \"Queens\", \"board\": 1, \"count\": 11}, {\"borough\": \"Manhattan\", \"board\": 4, \"count\": 7}, {\"borough\": \"Manhattan\", \"board\": 1, \"count\": 6}, {\"borough\": \"Manhattan\", \"board\": 5, \"count\": 6}, {\"borough\": \"Manhattan\", \"board\": 7, \"count\": 6}, {\"borough\": \"Queens\", \"board\": 7, \"count\": 6}, {\"borough\": \"Brooklyn\", \"board\": 10, \"count\": 5}]}",
+       "name": "neighbours"
+      },
+      {
+       "content": "ref 4: {\"precip_mm\": 0.4, \"tmax_c\": 16.4, \"source\": \"forecast_past_days\"}",
+       "name": "weather"
+      },
+      {
+       "content": "ref 5: {\"scope\": \"permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it\", \"truncated\": false, \"events\": []}",
+       "name": "events"
+      }
+     ],
+     "usage": {
+      "input": 1004,
+      "output": 344
+     }
+    },
+    {
+     "call": 2,
+     "cost": "0.001922",
+     "finish_reason": "tool_calls",
+     "messages": [
+      {
+       "content": "You look into one unusual day in the public NYC 311 service-request data: one complaint type in one community district had far more requests than the usual for that weekday. Use the tools to look at the day, then write a short finding with submit_finding.\n\nTools: series (daily counts), breakdown (the day's requests split by descriptor, zip code, hour, agency, location type or status), neighbours (the same complaint type that day in other districts), weather (rain and the day's high at Central Park) and events (permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it).\n\nRules for the finding:\n- Say what the spike is associated with, using only what the tools returned. Use the words \"associated with\" or \"coincided with\". Never write any of these: \"caused\", \"causing\", \"cause of\", \"because of\", \"due to\", \"owing to\", \"led to\", \"leads to\", \"leading to\", \"result of\", \"resulted in\", \"results in\", \"as a result\", \"triggered by\". A submission containing one is refused.\n- Any comparison (above, below, more, fewer, unusual, a surge, a spike) states both numbers it compares, taken from the tool results, such as \"58 against about 19 usual\".\n- If the tools show nothing that goes with the spike, say so plainly. Do not guess.\n- Two to four plain sentences, under 450 characters (a summary over 600 is refused), with the numbers you rely on.\n- Every tool result begins \"ref <n>:\", a number. evidence lists the numbers of the tool calls the summary relies on, for example [1, 3]. You can cite only results you have already read, so call the tools first and submit in a later reply: a submission in the same reply as new tool calls cannot cite them. Set wording_check to true only after you re-read the summary for the banned words.\nEvery reply you send, including errors, uses up one of a small number of calls; when two remain you must submit.",
+       "role": "system"
+      },
+      {
+       "content": "Date 2026-12-23 (Wednesday). Noise in Queens community district 8: 60 requests, against about 9.1 usual for that weekday (6.6 times). You have 5 calls in all; each reply uses one. Read the tool results, then submit in a separate reply.",
+       "role": "user"
+      },
+      {
+       "role": "assistant",
+       "tool_calls": [
+        {
+         "function": {
+          "arguments": "{\"days\": 60}",
+          "name": "series"
+         },
+         "id": "call_zGDwInX5pL9XRppUtEJpR6MY",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{\"by\": \"descriptor\", \"top\": 6}",
+          "name": "breakdown"
+         },
+         "id": "call_vsem6iv4Gs2v2Yfm6M4Bv5Az",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{}",
+          "name": "neighbours"
+         },
+         "id": "call_BPLb7uS5bfStayYwA9eehAgf",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{}",
+          "name": "weather"
+         },
+         "id": "call_pDGgk9JbWpMknIJHBViPAxq4",
+         "type": "function"
+        },
+        {
+         "function": {
+          "arguments": "{}",
+          "name": "events"
+         },
+         "id": "call_MNK64esDnUGp5WRgqNXQWe0N",
+         "type": "function"
+        }
+       ]
+      },
+      {
+       "content": "ref 1: {\"series\": [[\"2026-10-25\", 3], [\"2026-10-26\", 2], [\"2026-10-27\", 7], [\"2026-10-28\", 7], [\"2026-10-29\", 3], [\"2026-10-30\", 3], [\"2026-10-31\", 3], [\"2026-11-01\", 8], [\"2026-11-02\", 2], [\"2026-11-03\", 3], [\"2026-11-04\", 1], [\"2026-11-05\", 6], [\"2026-11-06\", 5], [\"2026-11-07\", 3], [\"2026-11-08\", 1], [\"2026-11-09\", 4], [\"2026-11-10\", 2], [\"2026-11-11\", 3], [\"2026-11-12\", 2], [\"2026-11-13\", 4], [\"2026-11-14\", 0], [\"2026-11-15\", 2], [\"2026-11-16\", 2], [\"2026-11-17\", 0], [\"2026-11-18\", 3], [\"2026-11-19\", 0], [\"2026-11-20\", 1], [\"2026-11-21\", 2], [\"2026-11-22\", 1], [\"2026-11-23\", 0], [\"2026-11-24\", 0], [\"2026-11-25\", 7], [\"2026-11-26\", 1], [\"2026-11-27\", 1], [\"2026-11-28\", 1], [\"2026-11-29\", 2], [\"2026-11-30\", 13], [\"2026-12-01\", 8], [\"2026-12-02\", 6], [\"2026-12-03\", 2], [\"2026-12-04\", 10], [\"2026-12-05\", 6], [\"2026-12-06\", 7], [\"2026-12-07\", 26], [\"2026-12-08\", 8], [\"2026-12-09\", 22], [\"2026-12-10\", 34], [\"2026-12-11\", 28], [\"2026-12-12\", 17], [\"2026-12-13\", 34], [\"2026-12-14\", 9], [\"2026-12-15\", 16], [\"2026-12-16\", 24], [\"2026-12-17\", 20], [\"2026-12-18\", 21], [\"2026-12-19\", 12], [\"2026-12-20\", 34], [\"2026-12-21\", 69], [\"2026-12-22\", 34], [\"2026-12-23\", 60]]}",
+       "role": "tool",
+       "tool_call_id": "call_zGDwInX5pL9XRppUtEJpR6MY"
+      },
+      {
+       "content": "ref 2: [[\"Alarm\", 60]]",
+       "role": "tool",
+       "tool_call_id": "call_vsem6iv4Gs2v2Yfm6M4Bv5Az"
+      },
+      {
+       "content": "ref 3: {\"this_district\": 60, \"other_districts\": [{\"borough\": \"Manhattan\", \"board\": 8, \"count\": 17}, {\"borough\": \"Brooklyn\", \"board\": 6, \"count\": 16}, {\"borough\": \"Manhattan\", \"board\": 6, \"count\": 14}, {\"borough\": \"Queens\", \"board\": 1, \"count\": 11}, {\"borough\": \"Manhattan\", \"board\": 4, \"count\": 7}, {\"borough\": \"Manhattan\", \"board\": 1, \"count\": 6}, {\"borough\": \"Manhattan\", \"board\": 5, \"count\": 6}, {\"borough\": \"Manhattan\", \"board\": 7, \"count\": 6}, {\"borough\": \"Queens\", \"board\": 7, \"count\": 6}, {\"borough\": \"Brooklyn\", \"board\": 10, \"count\": 5}]}",
+       "role": "tool",
+       "tool_call_id": "call_BPLb7uS5bfStayYwA9eehAgf"
+      },
+      {
+       "content": "ref 4: {\"precip_mm\": 0.4, \"tmax_c\": 16.4, \"source\": \"forecast_past_days\"}",
+       "role": "tool",
+       "tool_call_id": "call_pDGgk9JbWpMknIJHBViPAxq4"
+      },
+      {
+       "content": "ref 5: {\"scope\": \"permitted events that list this district and whose scheduled span covers the day; a long span does not mean activity throughout it\", \"truncated\": false, \"events\": []}\nYou have 4 calls left.",
+       "role": "tool",
+       "tool_call_id": "call_MNK64esDnUGp5WRgqNXQWe0N"
+      }
+     ],
+     "reply": {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"summary\":\"On 2026-12-23 the Noise spike in Queens CD 8 was associated with descriptor \\\"Alarm\\\" (60 requests). The 60 requests compared with 17 in the next-highest district that day. The day had light rain (0.4 mm) and a 16.4\u00b0C high and there were no permitted events listing the district that span the day.\",\"evidence\":[2,3,4,5],\"wording_check\":true}",
+         "name": "submit_finding"
+        },
+        "id": "call_DFd1zNxcqikH8SrFHJAFPTLe",
+        "type": "function"
+       }
+      ]
+     },
+     "tool_results": [
+      {
+       "content": "accepted",
+       "name": "submit_finding"
+      }
+     ],
+     "usage": {
+      "input": 2152,
+      "output": 692
+     }
+    }
+   ],
+   "weather": {
+    "precip_mm": 0.4,
+    "source": "forecast_past_days",
+    "tmax_c": 16.4
+   }
+  }
+ ],
+ "skipped_reason": null,
+ "tested": 1458
+}
